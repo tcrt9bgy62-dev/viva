@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<title>Viva - Bien-être</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101014;
+  color: #f5f2f7;
+  font-family: -apple-system, sans-serif;
+  padding: 28px 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 27px; font-weight: 800; }
+.logo span { color: #b69aff; }
+.tag { color: #9993a5; font-size: 13px; }
+h1 { font-size: 29px; margin-top: 40px; }
+.subtitle { color: #aaa4b2; }
+.card {
+  background: #1d1b25;
+  border: 1px solid #302b3b;
+  border-radius: 20px;
+  padding: 22px;
+  margin-top: 22px;
+}
+.card h2 { font-size: 19px; margin-top: 0; }
+button {
+  background: #b69aff;
+  color: #17121e;
+  border: 0;
+  border-radius: 13px;
+  padding: 14px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  width: 100%;
+  margin-top: 12px;
+}
+.option {
+  background: #292532;
+  color: white;
+  border: 1px solid #393343;
+  margin-top: 9px;
+}
+.small { color: #aaa4b2; font-size: 13px; }
+#result { color: #c9b5ff; margin-top: 15px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">viva<span>.</span></div>
+  <div class="tag">TON ESPACE BIEN-ÊTRE</div>
+</header>
+
+<h1>Prends du temps<br>pour toi.</h1>
+<p class="subtitle">Un petit pas à la fois. À ton rythme.</p>
+
+<div class="card">
+  <p class="small">TON RENDEZ-VOUS DU JOUR</p>
+  <h2>Comment tu te sens aujourd'hui ?</h2>
+  <p class="small">Prends un instant pour faire le point.</p>
+  <button class="option" onclick="feel('Très bien')">😊 Très bien</button>
+  <button class="option" onclick="feel('Bien')">🙂 Bien</button>
+  <button class="option" onclick="feel('Moyennement')">😐 Moyennement</button>
+  <button class="option" onclick="feel('Pas très bien')">🌧️ Pas très bien</button>
+  <p id="result"></p>
+</div>
+
+<div class="card">
+  <p class="small">TON PETIT OBJECTIF</p>
+  <h2>Accorde-toi une pause.</h2>
+  <p class="small">Quelques minutes pour respirer, te détendre et ralentir.</p>
+  <button onclick="pause()">Commencer ma pause</button>
+  <p id="pause"></p>
+</div>
+
+<div class="card">
+  <h2>Bienvenue chez Viva.</h2>
+  <p class="small">Ton espace personnel pour prendre soin de ton équilibre, développer tes habitudes et avancer à ton rythme.</p>
+</div>
+
+<script>
+function feel(mood) {
+  document.getElementById('result').textContent =
+    'Merci pour ton partage. 💜 Tu as le droit de ressentir ce que tu ressens.';
+}
+function pause() {
+  document.getElementById('pause').textContent =
+    'Pose-toi quelques minutes. Cette pause est à toi. 💜';
+}
+</script>
+
+</body>
+</html>
